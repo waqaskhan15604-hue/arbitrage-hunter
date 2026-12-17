@@ -1,0 +1,10 @@
+{
+  "name": "crypto-arbitrage-scanner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Read-only cross-exchange spot arbitrage scanner for Binance, MEXC and Bitget",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.21.2" }
+}
